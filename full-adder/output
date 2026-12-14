@@ -1,0 +1,91 @@
+UVM_INFO @ 0: reporter [RNTST] Running test fa_test...
+
+=====END OF ELABORATION =======
+UVM_INFO /apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_root.svh(594) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               fa_test                 -     @341 
+  env                      fa_env                  -     @354 
+    agent                  fa_agent                -     @363 
+      drv                  fa_driver               -     @548 
+        rsp_port           uvm_analysis_port       -     @567 
+        seq_item_port      uvm_seq_item_pull_port  -     @557 
+      mon                  fa_monitor              -     @577 
+        mon_ap             uvm_analysis_port       -     @586 
+      seqr                 fa_sequencer            -     @411 
+        rsp_export         uvm_analysis_export     -     @420 
+        seq_item_export    uvm_seq_item_pull_imp   -     @538 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    cov                    fa_coverage             -     @391 
+      analysis_imp         uvm_analysis_imp        -     @400 
+    sb                     fa_scoreboard           -     @372 
+      sb_ap                uvm_analysis_imp        -     @381 
+--------------------------------------------------------------
+
+UVM_INFO sequence.sv(36) @ 0: uvm_test_top.env.agent.seqr@@seq [OVERRIDE] Extended sequence is running
+UVM_INFO monitor.sv(31) @ 6: uvm_test_top.env.agent.mon [MONITOR] a=0 b=0 cin=0 sum=0 cout=0
+UVM_INFO scoreboard.sv(18) @ 6: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 10: uvm_test_top.env.agent.drv [driver] a=0 b=0 cin=0
+UVM_INFO monitor.sv(31) @ 16: uvm_test_top.env.agent.mon [MONITOR] a=0 b=0 cin=0 sum=0 cout=0
+UVM_INFO scoreboard.sv(18) @ 16: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 20: uvm_test_top.env.agent.drv [driver] a=0 b=0 cin=1
+UVM_INFO monitor.sv(31) @ 26: uvm_test_top.env.agent.mon [MONITOR] a=0 b=0 cin=1 sum=1 cout=0
+UVM_INFO scoreboard.sv(18) @ 26: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 30: uvm_test_top.env.agent.drv [driver] a=0 b=1 cin=0
+UVM_INFO monitor.sv(31) @ 36: uvm_test_top.env.agent.mon [MONITOR] a=0 b=1 cin=0 sum=1 cout=0
+UVM_INFO scoreboard.sv(18) @ 36: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 40: uvm_test_top.env.agent.drv [driver] a=0 b=1 cin=1
+UVM_INFO monitor.sv(31) @ 46: uvm_test_top.env.agent.mon [MONITOR] a=0 b=1 cin=1 sum=0 cout=1
+UVM_INFO scoreboard.sv(18) @ 46: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 50: uvm_test_top.env.agent.drv [driver] a=1 b=0 cin=0
+UVM_INFO monitor.sv(31) @ 56: uvm_test_top.env.agent.mon [MONITOR] a=1 b=0 cin=0 sum=1 cout=0
+UVM_INFO scoreboard.sv(18) @ 56: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 60: uvm_test_top.env.agent.drv [driver] a=1 b=0 cin=1
+UVM_INFO monitor.sv(31) @ 66: uvm_test_top.env.agent.mon [MONITOR] a=1 b=0 cin=1 sum=0 cout=1
+UVM_INFO scoreboard.sv(18) @ 66: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 70: uvm_test_top.env.agent.drv [driver] a=1 b=1 cin=0
+UVM_INFO monitor.sv(31) @ 76: uvm_test_top.env.agent.mon [MONITOR] a=1 b=1 cin=0 sum=0 cout=1
+UVM_INFO scoreboard.sv(18) @ 76: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO driver.sv(24) @ 80: uvm_test_top.env.agent.drv [driver] a=1 b=1 cin=1
+UVM_INFO monitor.sv(31) @ 86: uvm_test_top.env.agent.mon [MONITOR] a=1 b=1 cin=1 sum=1 cout=1
+UVM_INFO scoreboard.sv(18) @ 86: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO monitor.sv(31) @ 96: uvm_test_top.env.agent.mon [MONITOR] a=1 b=1 cin=1 sum=1 cout=1
+UVM_INFO scoreboard.sv(18) @ 96: uvm_test_top.env.sb [scoreboard] FULL ADDER TEST PASS
+UVM_INFO /apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_objection.svh(1276) @ 100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+FULL ADDER FUNCTIONAL COVERAGE
+A COVERAGE = 100.00%
+B COVERAGE = 100.00%
+CIN COVERAGE = 100.00%
+CROSS COVERAGE =  100.00%
+FULL ADDER SCOREBOARD
+pass = 10
+fail = 0
+UVM_INFO /apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_report_server.svh(904) @ 100: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   33
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[MONITOR]    10
+[OVERRIDE]     1
+[RNTST]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+[driver]     8
+[scoreboard]    10
+
+$finish called from file "/apps/vcsmx/vcs/X-2025.06-SP1//etc/uvm-1.2/src/base/uvm_root.svh", line 532.
+$finish at simulation time                  100
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 100 ns
+CPU Time:      0.570 seconds;       Data structure size:   0.3Mb
+Mon Dec 14 01:41:01 2026
+Done
